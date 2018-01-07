@@ -24,7 +24,7 @@ The structure of an error thrown by Apex controller:
 {
   "name": "ApexActionError",
   "message": "The message thrown from Apex controller using AuraHandledException class",
-  "entries": [{}]
+  "entries": [{ "message": "The message thrown from Apex controller using AuraHandledException class"}]
 }
 ```
 
