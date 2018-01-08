@@ -97,22 +97,6 @@ component.lax.enqueue('c.save')
   });
 ```
 
-In case you want to use your custom error type in different components, you should create and register it in a root level component or application:
-```javascript
-// registration in the root:
-component.lax.util.registerError(MyCustomError)
-
-// usage in the child components:
-const errors = component.lax.errors;
-component.lax.enqueue('c.save')
-  .then(result => {
-      throw new errors.MyCustomError();
-  })
-  .catch(errors.MyCustomError, e => {
-      //will end up here now
-  });
-```
-
 ### Aliases
 
 Lax provides several aliases to simplify the LaxPromise chaining even more.
